@@ -1,0 +1,8 @@
+sentence1,sentence2,expected_relationship,similarity_score
+I love machine learning,I enjoy studying machine learning,similar,0.7824222445487976
+The weather is beautiful,It is a lovely sunny day,similar,0.7136288285255432
+I want to buy a laptop,I plan to purchase a computer,similar,0.7195663452148438
+I love playing cricket,The stock market is unpredictable,unrelated,0.005851570516824722
+The company increased revenue,The company's sales grew,similar,0.7320266962051392
+Python is a programming language,The Earth revolves around the Sun,unrelated,0.0666954517364502
+How can I apply for a job,What is the process for applying for employment,similar,0.7702221274375916
