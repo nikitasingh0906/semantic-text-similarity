@@ -1,9 +1,0 @@
-
-sentence1,sentence2,expected_relationship
-"I love machine learning","I enjoy studying machine learning",similar
-"The weather is beautiful","It is a lovely sunny day",similar
-"I want to buy a laptop","I plan to purchase a computer",similar
-"I love playing cricket","The stock market is unpredictable",unrelated
-"The company increased revenue","The company's sales grew",similar
-"Python is a programming language","The Earth revolves around the Sun",unrelated
-"How can I apply for a job","What is the process for applying for employment",similar
